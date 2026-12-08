@@ -3,7 +3,10 @@ info:
   model: int-scaffold
 packages:
 - name: Serengeti0812Project
-  gitBranch: master
+  gitServerName: src_shared_GithubCtrl_Arti
+  gitUrl: https://github.com/ArtiKhareNew
+  gitUsername: ArtiKhareNew
+  gitBranch: main
 - name: WmMongoDBAdapter
   version: 9.12.0.0.12
   wpmServer: https://packages.webmethods.io
