@@ -19,18 +19,18 @@ packages:
   gitUsername: ArtiKhareGitlab
   gitBranch: master
 - name: DivisionPackage
-  version: "6.0"
-  gitServerName: src_shared_GithubCtrl_Arti
+  version: "5.0"
+  gitServerName: src_shared_GithubCtrl_Arti1
   gitUrl: https://github.com/ArtiKhareNew
   gitUsername: ArtiKhareNew
-  gitBranch: lowerversion
+  gitBranch: main
 services:
 - serviceName: project.serengeti0812.integrations:gitlabfs
   packages:
   - name: Serengeti0812Project
     version: "1.0"
   - name: DivisionPackage
-    version: "6.0"
+    version: "5.0"
   - name: AddPublicService
     version: "6.0"
   - name: WmMongoDBAdapter
@@ -45,15 +45,19 @@ services:
   packages:
   - name: WmPublic
     version: 12.1.0.0.1406
-- serviceName: project.serengeti0812.streaming.connections:EmbeddedMessaging
+- serviceName: project.serengeti0812.integrations:xml
   packages:
   - name: Serengeti0812Project
     version: "1.0"
   - name: DivisionPackage
-    version: "6.0"
+    version: "5.0"
   - name: AddPublicService
     version: "6.0"
   - name: WmMongoDBAdapter
     version: 9.12.0.0.12
     wpmServer: https://packages.webmethods.io
     wpmRegistry: licensed
+- serviceName: pub.xmldata:xmlDataToXMLString
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.1406
