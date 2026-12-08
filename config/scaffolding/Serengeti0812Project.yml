@@ -5,6 +5,24 @@ packages:
 - name: Serengeti0812Project
   gitBranch: master
 - name: WmMongoDBAdapter
+  version: 9.12.0.0.12
   wpmServer: https://packages.webmethods.io
   wpmRegistry: licensed
   wpmVersion: v9.12.0.5
+- name: AddPublicService
+  version: "6.0"
+  gitServerName: src_shared_GitLabCtrl_Arti
+  gitUrl: https://gitlab.com/ArtiKhareGitlab
+  gitUsername: ArtiKhareGitlab
+  gitBranch: master
+services:
+- serviceName: project.serengeti0812.streaming.connections:EmbeddedMessaging
+  packages:
+  - name: Serengeti0812Project
+    version: "1.0"
+  - name: AddPublicService
+    version: "6.0"
+  - name: WmMongoDBAdapter
+    version: 9.12.0.0.12
+    wpmServer: https://packages.webmethods.io
+    wpmRegistry: licensed
