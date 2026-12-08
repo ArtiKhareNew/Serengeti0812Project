@@ -23,7 +23,7 @@ packages:
   gitServerName: src_shared_GithubCtrl_Arti
   gitUrl: https://github.com/ArtiKhareNew
   gitUsername: ArtiKhareNew
-  gitBranch: main
+  gitBranch: lowerversion
 services:
 - serviceName: project.serengeti0812.integrations:gitlabfs
   packages:
