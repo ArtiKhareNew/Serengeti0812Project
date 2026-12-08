@@ -25,6 +25,26 @@ packages:
   gitUsername: ArtiKhareNew
   gitBranch: main
 services:
+- serviceName: project.serengeti0812.integrations:en
+  packages:
+  - name: Serengeti0812Project
+    version: "1.0"
+  - name: DivisionPackage
+    version: "5.0"
+  - name: AddPublicService
+    version: "6.0"
+  - name: WmMongoDBAdapter
+    version: 9.12.0.0.12
+    wpmServer: https://packages.webmethods.io
+    wpmRegistry: licensed
+- serviceName: pub.security:encrypt
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.1406
+- serviceName: pub.security:decrypt
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.1406
 - serviceName: project.serengeti0812.integrations:gitlabfs
   packages:
   - name: Serengeti0812Project
