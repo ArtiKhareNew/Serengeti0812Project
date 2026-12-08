@@ -18,11 +18,18 @@ packages:
   gitUrl: https://gitlab.com/ArtiKhareGitlab
   gitUsername: ArtiKhareGitlab
   gitBranch: master
+- name: DivisionPackage
+  gitServerName: src_shared_GithubCtrl_Arti
+  gitUrl: https://github.com/ArtiKhareNew
+  gitUsername: ArtiKhareNew
+  gitBranch: main
 services:
 - serviceName: project.serengeti0812.integrations:gitlabfs
   packages:
   - name: Serengeti0812Project
     version: "1.0"
+  - name: DivisionPackage
+    version: "6.0"
   - name: AddPublicService
     version: "6.0"
   - name: WmMongoDBAdapter
@@ -41,6 +48,8 @@ services:
   packages:
   - name: Serengeti0812Project
     version: "1.0"
+  - name: DivisionPackage
+    version: "6.0"
   - name: AddPublicService
     version: "6.0"
   - name: WmMongoDBAdapter
